@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>قدو بلي</title>
+  <title>قدو بلي | Qado Play</title>
   <style>
     * {
       box-sizing: border-box;
@@ -20,13 +20,13 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 22px;
+      gap: 20px;
       padding: 20px;
       text-align: center;
     }
 
     .logo-box {
-      max-width: 280px;
+      max-width: 260px;
       width: 100%;
     }
 
@@ -34,7 +34,19 @@
       width: 100%;
       height: auto;
       display: block;
-      border-radius: 16px;
+      border-radius: 18px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    }
+
+    .title-box h1 {
+      font-size: 24px;
+      color: #f8fafc;
+      margin-bottom: 4px;
+    }
+
+    .title-box p {
+      font-size: 14px;
+      color: #94a3b8;
     }
 
     .actions {
@@ -48,20 +60,35 @@
 
     .btn {
       flex: 1 1 160px;
-      padding: 13px 20px;
+      padding: 14px 20px;
       border-radius: 12px;
       border: 1px solid rgba(56, 189, 248, 0.5);
       background: rgba(15, 23, 42, 0.9);
       color: #e0f2fe;
       font-size: 16px;
       font-weight: 700;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       cursor: pointer;
       transition: 0.2s ease;
     }
 
-    .btn:hover {
-      background: rgba(14, 165, 233, 0.2);
+    .btn-primary {
+      background: linear-gradient(135deg, #0284c7, #0369a1);
       border-color: #38bdf8;
+      color: #ffffff;
+    }
+
+    .btn:hover {
+      background: rgba(14, 165, 233, 0.25);
+      border-color: #38bdf8;
+      transform: translateY(-2px);
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #0ea5e9, #0284c7);
     }
 
     .contact-card {
@@ -70,10 +97,10 @@
       background: rgba(15, 23, 42, 0.75);
       border: 1px solid rgba(56, 189, 248, 0.25);
       border-radius: 14px;
-      padding: 14px 18px;
+      padding: 16px 18px;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 12px;
     }
 
     .contact-item {
@@ -83,12 +110,22 @@
       gap: 10px;
       font-size: 15px;
       color: #cbd5e1;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      padding-bottom: 8px;
     }
 
-    .contact-item a {
+    .contact-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .contact-item a, .contact-item span.val {
       color: #38bdf8;
       text-decoration: none;
       font-weight: 700;
+    }
+
+    .ltr {
       direction: ltr;
     }
 
@@ -103,19 +140,32 @@
     <img src="logo.png" alt="قدو بلي">
   </div>
 
+  <div class="title-box">
+    <h1>قدو بلي | Qado Play</h1>
+    <p>هوست التفعيل والأدوات لأجهزة البلايستيشن</p>
+  </div>
+
   <div class="actions">
-    <button class="btn" type="button">تفعيل</button>
-    <button class="btn" type="button">الأدوات</button>
+    <a class="btn btn-primary" href="frontend/installer-page/index.html">تفعيل</a>
+    <a class="btn" href="frontend/autoloader/index.html">الأدوات</a>
   </div>
 
   <div class="contact-card">
     <div class="contact-item">
-      <span>رقم الهاتف:</span>
-      <a href="tel:07736513664">07736513664</a>
+      <span>العنوان:</span>
+      <span class="val">بغداد - البلديات - منطقة الـ UN</span>
+    </div>
+    <div class="contact-item">
+      <span>واتساب واتصال:</span>
+      <a class="ltr" href="https://wa.me" target="_blank" rel="noopener">07736513664</a>
+    </div>
+    <div class="contact-item">
+      <span>تليجرام:</span>
+      <a class="ltr" href="https://t.me" target="_blank" rel="noopener">@qato_p</a>
     </div>
     <div class="contact-item">
       <span>تيك توك:</span>
-      <a href="https://www.tiktok.com/@moq_7mo" target="_blank" rel="noopener">@moq_7mo</a>
+      <a class="ltr" href="https://www.tiktok.com/@moq_7mo" target="_blank" rel="noopener">@moq_7mo</a>
     </div>
   </div>
 
