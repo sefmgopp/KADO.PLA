@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قدو بلي</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #0b192c 0%, #05070d 75%);
+      color: #ffffff;
+      font-family: system-ui, -apple-system, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 22px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .logo-box {
+      max-width: 280px;
+      width: 100%;
+    }
+
+    .logo-box img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 16px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      width: 100%;
+      max-width: 420px;
+    }
+
+    .btn {
+      flex: 1 1 160px;
+      padding: 13px 20px;
+      border-radius: 12px;
+      border: 1px solid rgba(56, 189, 248, 0.5);
+      background: rgba(15, 23, 42, 0.9);
+      color: #e0f2fe;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .btn:hover {
+      background: rgba(14, 165, 233, 0.2);
+      border-color: #38bdf8;
+    }
+
+    .contact-card {
+      width: 100%;
+      max-width: 420px;
+      background: rgba(15, 23, 42, 0.75);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 14px;
+      padding: 14px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 15px;
+      color: #cbd5e1;
+    }
+
+    .contact-item a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 700;
+      direction: ltr;
+    }
+
+    .contact-item a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo-box">
+    <img src="logo.png" alt="قدو بلي">
+  </div>
+
+  <div class="actions">
+    <button class="btn" type="button">تفعيل</button>
+    <button class="btn" type="button">الأدوات</button>
+  </div>
+
+  <div class="contact-card">
+    <div class="contact-item">
+      <span>رقم الهاتف:</span>
+      <a href="tel:07736513664">07736513664</a>
+    </div>
+    <div class="contact-item">
+      <span>تيك توك:</span>
+      <a href="https://www.tiktok.com/@moq_7mo" target="_blank" rel="noopener">@moq_7mo</a>
+    </div>
+  </div>
+
+</body>
+</html>
